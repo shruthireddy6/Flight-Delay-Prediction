@@ -1,61 +1,114 @@
-# Flight Delay Prediction Based on Aviation Big Data and Machine Learning
+# ✈️ Flight Delay Prediction Based on Aviation Big Data and Machine Learning
 
-## Project Overview
-This project is a Django-based web application designed to predict flight delays using aviation-related data.
+A Django-based web application that uses aviation-related data and a machine learning prediction workflow to estimate potential flight delays.
 
-The application provides a web interface where users can enter flight-related information and obtain a prediction through the implemented prediction workflow.
+## 📌 Project Overview
 
-## Technologies Used
-- Python
-- Django
-- Machine Learning
-- HTML
-- CSS
-- JavaScript
-- MySQL
+Flight delays can affect passengers, airlines, and airport operations. This project explores how aviation data and machine learning can be used to support flight delay prediction.
 
-## Key Features
-- Web-based user interface
-- Flight information input
-- Backend integration using Django
-- Database integration
-- Flight delay prediction workflow
+The application provides a web interface where users can enter flight-related information and receive a prediction.
 
-## Project Structure
-The project contains Django applications, templates, database-related files and supporting resources.
+## 🚀 Features
 
-## Installation and Setup
+- Web-based application built with Django.
+- Flight information input through a user interface.
+- Backend integration with Python and Django.
+- MySQL database integration.
+- Flight delay prediction workflow.
+- Separate Django applications for users and service providers.
 
-1. Clone the repository:
+## 🛠️ Technologies Used
 
-   `git clone https://github.com/shruthireddy6/Flight-Delay-Prediction.git`
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Django | Web framework |
+| Machine Learning | Prediction workflow |
+| MySQL | Database |
+| HTML & CSS | Frontend |
+| JavaScript | Client-side functionality |
+| Git & GitHub | Version control |
 
-2. Navigate into the project directory.
+## 📂 Project Structure
 
-3. Create and activate a virtual environment:
+```text
+Flight_Delay_Prediction/
+│
+├── flight_delay_prediction/
+│   ├── manage.py
+│   ├── flight_delay_prediction/
+│   ├── Remote_User/
+│   └── Service_Provider/
+│
+├── Flight_Delay.xlsx
+├── flight_delay_prediction.sql
+├── DataStructure.txt
+├── .gitignore
+└── README.md
+```
 
-   `python3 -m venv venv`
+## ⚙️ Installation and Setup
 
-   `source venv/bin/activate`
+### 1. Clone the repository
 
-4. Install the required dependencies.
+```bash
+git clone https://github.com/shruthireddy6/Flight-Delay-Prediction.git
+```
 
-5. Configure your local database settings.
+### 2. Navigate to the project folder
 
-6. Run migrations:
+```bash
+cd Flight-Delay-Prediction
+```
 
-   `python manage.py migrate`
+### 3. Create a virtual environment
 
-7. Start the Django development server:
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
 
-   `python manage.py runserver`
+### 4. Install dependencies
 
-8. Open `http://127.0.0.1:8000/` in your browser.
+Install the Python packages required by the project.
 
-## Project Status
-Academic project – developed as part of the Computer Science curriculum.
+### 5. Configure environment variables
 
-## Author
-Nomula Shruthi
+Create a `.env` file in the project root and configure your local Django secret key and database credentials.
 
+**Never upload your `.env` file or database passwords to GitHub.**
+
+### 6. Run database migrations
+
+```bash
+python3 flight_delay_prediction/manage.py migrate
+```
+
+### 7. Start the development server
+
+```bash
+python3 flight_delay_prediction/manage.py runserver
+```
+
+### 8. Open the application
+
+Visit:
+
+`http://127.0.0.1:8000/`
+
+## 🎯 Project Objective
+
+To explore the application of machine learning and aviation data in predicting flight delays through a web-based system.
+
+## 👩‍💻 Author
+
+**Nomula Shruthi**
+
+Computer Science Student
+
+- GitHub: [shruthireddy6](https://github.com/shruthireddy6)
+
+---
+
+*Academic project developed as part of the Computer Science curriculum.*
 GitHub: https://github.com/shruthireddy6
